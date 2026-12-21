@@ -11,9 +11,9 @@ env:
   ISSUE_REPO: giantswarm/giantswarm
   PROJECT_OWNER: giantswarm
   PROJECT_NUMBER: "273"
-  ISSUE_LABEL: team/rocket
+  ISSUE_LABEL: team/octopus
   STATUS_VALUE: Inbox
-  TEAM_VALUE: Rocket
+  TEAM_VALUE: Octopus
 
 jobs:
   create-issue:
